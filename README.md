@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="500px" src="https://github.com/PyBotDevs/resources/blob/base/nka/nka_black.png?raw=true">
+  <img width="500px" src="https://github.com/nkaorg/resources/blob/base/nka/nka_black.png?raw=true">
 </p>
 
 <h1 align='center'>NKA Web, the official website of NKA.</h1>
